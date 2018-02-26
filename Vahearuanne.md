@@ -21,7 +21,7 @@ Martin <br>
 * Esialgne kasutajaliides (detailvaade- pesulad tab) <br>
 * Springbooti installeerimine <br> <br>
 Mark <br>
-*** Projektiplaan <br>**
+Projektiplaan <br> <br>
 Projekt <br>
 Projektis on valmis kaart ja tegeleme sellega, et seal kuvataks pesulad <br>
 On olemas 3 tabi: home, pesulad, meist.  <br>
