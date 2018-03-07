@@ -16,7 +16,6 @@ Kärcher autopesula : 1€ ligikaudu 100 sekundit
 Isepesula 24 : 1 Žetoon 1€ - kestab 1 minut
               - koduleht: http://isepesula24.ee/
 
-SV pesula : hinnakiri/koduleht puudub
 
 Aqua pesula : 1€ kestab 1,5 minutit
              - koduleht: http://aquapesula.ee/
