@@ -27,6 +27,7 @@ Pesula detailvaade (andmebaasiga)	- Martin Amor<br>
 Kasutajaliidese parandamine ja viimistlemine - Mark Luik<br>
 Admin vaade<br>
 ### 3. Iteratsioon - <br>
+2.Iteratsioonis tegemata jäänud tööde lõpetamine<br>
 Mobiilirakenduseks konvertimine	- Andre Laurimaa<br>
 “Go” nupp (detailivaates) 		- Martin Amor, Mark Luik<br>
 Vajutades ”Go” avab navigatsiooni rakenduses<br>
