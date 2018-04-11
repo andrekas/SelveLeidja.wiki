@@ -9,14 +9,14 @@ Kommentaaride sidumine back-endiga(spring ja mariadb)
 
 Martin 
 
-Andmebaasi genereerimine 
+Andmebaasi genereerimine <br>
 Andmebaasi sidumine front-endiga (pesulate detailide kuvamine andmebaasist)(pooleli)
 
 Mark 
 
-Burndown chart
-Retroperspektiiv
-Probleemid programmide seadistamisel
+Burndown chart <br>
+Retroperspektiiv <br>
+Probleemid programmide seadistamisel <br>
 
 Projekt 
 Projektis on valmis google mapsi integratsioon
