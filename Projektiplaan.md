@@ -27,6 +27,7 @@ Kasutajaliidese parandamine ja viimistlemine - Mark Luik<br>
 Mobiilirakenduseks konvertimine	- Andre Laurimaa<br>
 “Go” nupp (detailivaates) 		- Martin Amor, Mark Luik<br>
 Vajutades ”Go” avab navigatsiooni rakenduses<br>
+Testimine
 
 
 
