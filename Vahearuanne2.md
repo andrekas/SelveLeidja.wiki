@@ -9,7 +9,8 @@ Kommentaaride sidumine back-endiga(spring ja mariadb)
 
 Martin 
 
-
+Andmebaasi genereerimine 
+Andmebaasi sidumine front-endiga (pesulate detailide kuvamine andmebaasist)(pooleli)
 
 Mark 
 
@@ -19,6 +20,7 @@ Projekt
 Projektis on valmis google mapsi integratsioon
 On olemas 3 tabi: home, pesulad, meist. 
 Home tabil on kuvatud kaart, kus on kõik pesulad peal ning kõigil on logod ka. 
+Pesula tabil valmis kommentaaride kuvamine
 Pesulad tabil on tegemisel nupud iga pesula jaoks, et sealt kuvada nende kõigi info. 
 
 Probleemid 
