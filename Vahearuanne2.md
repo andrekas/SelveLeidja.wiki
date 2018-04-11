@@ -4,7 +4,7 @@ Iga liikme tehtud töö:
 
 Andre 
 
-Front-Endi viimistlemine
+Front-Endi viimistlemine <br>
 Kommentaaride sidumine back-endiga(spring ja mariadb)
 
 Martin 
