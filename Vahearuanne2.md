@@ -14,7 +14,9 @@ Andmebaasi sidumine front-endiga (pesulate detailide kuvamine andmebaasist)(pool
 
 Mark 
 
-
+Burndown chart
+Retroperspektiiv
+Probleemid programmide seadistamisel
 
 Projekt 
 Projektis on valmis google mapsi integratsioon
