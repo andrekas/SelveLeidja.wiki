@@ -18,12 +18,12 @@ Burndown chart <br>
 Retroperspektiiv <br>
 Probleemid programmide seadistamisel <br>
 
-Projekt 
-Projektis on valmis google mapsi integratsioon
-On olemas 3 tabi: home, pesulad, meist. 
-Home tabil on kuvatud kaart, kus on kõik pesulad peal ning kõigil on logod ka. 
-Pesula tabil valmis kommentaaride kuvamine
-Pesulad tabil on tegemisel nupud iga pesula jaoks, et sealt kuvada nende kõigi info. 
+Projekt <br>
+Projektis on valmis google mapsi integratsioon <br>
+On olemas 3 tabi: home, pesulad, meist. <br>
+Home tabil on kuvatud kaart, kus on kõik pesulad peal ning kõigil on logod ka. <br>
+Pesula tabil valmis kommentaaride kuvamine <br>
+Pesulad tabil on tegemisel nupud iga pesula jaoks, et sealt kuvada nende kõigi info. <br>
 
 Probleemid 
 
