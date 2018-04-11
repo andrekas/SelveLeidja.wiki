@@ -27,6 +27,6 @@ Pesulad tabil on tegemisel nupud iga pesula jaoks, et sealt kuvada nende kõigi 
 
 Probleemid 
 
-Läbi reacti andmebaasi failide lisamine
-ning osade andmete lugemine andmebaasist ning nende kuvamine reactis nii nagu soovime.
+Läbi reacti andmebaasi failide lisamine <br>
+ning osade andmete lugemine andmebaasist ning nende kuvamine reactis nii nagu soovime. <br>
 Vaikselt tegeleme nendega, kuid võtab väga palju aega.
