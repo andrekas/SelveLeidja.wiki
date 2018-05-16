@@ -7,6 +7,6 @@ Selveleidja rakenduse/veebilehe eesmärk on aidata muuta, selle kasutajatel, end
 
 Meeskond:
 
-* Andre Laurimaa - 
-* Martin Amor - 
-* Mark Evan Luik - 
+* Andre Laurimaa - front-end
+* Martin Amor - back-end
+* Mark Evan Luik - analüütik
