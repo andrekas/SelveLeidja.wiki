@@ -2,7 +2,7 @@ Selveleidja rakenduse/veebilehe eesmärk on aidata muuta, selle kasutajatel, end
 
 * Kasutajale on nähtav kaart, kus on märgitud kõik lähedal asuvad selvepesulad(hetkel Tallinna piirkond)
 * Kasutajal on võimalik vaadata pesula kohta täpsemat informatsiooni(hind, aadress, hinnang, kommentaarid)
-* Kasutaja soovil pakub on võimalik kasutada navigatsiooni rakendust, mis annab juhised pesulani jõudmiseks
+* Kasutaja soovil pakub rakendus võimalust kasutada navigatsiooni rakendust, mis annab juhised pesulani jõudmiseks
 * Adminil on õigus lisada/eemaldada pesulaid ning muuta nende kohta käivat informatsiooni
 
 Meeskond:
