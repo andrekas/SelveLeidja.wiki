@@ -30,5 +30,7 @@ Veebilehe kasutusmugavuse ning välimuse parandused.
 
 Lisatud pesulani navigeerimise võimalus.
 
+Lisatud testid.
+
 **Probleemid**
 
