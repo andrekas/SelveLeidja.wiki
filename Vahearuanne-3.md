@@ -26,6 +26,8 @@ On olemas 3 tabi: Home, Pesulad, Meist.
 
 Veebilehe kasutusmugavuse ning välimuse parandused.
 
+Mobiilirakenduse tegemine
+
 Lisatud pesulani navigeerimise võimalus.
 
 Lisatud testid.
