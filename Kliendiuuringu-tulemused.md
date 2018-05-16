@@ -37,5 +37,5 @@ Küsimustikule vastajaid on analüüsi tegemise ajal kokku 56. Vastav statistika
 
 **Kokkuvõte**
 
-Küsitluse tulemusi hinnates ei olnud võimalik teha piisavalt täpseid ennustusi kliendibaasi suurusele. Küsitlus osutus kasulikuks lisafunktsioonida arendamise seisukohalt. Arendamisele tuleb nimelt 3 lisafunktsiooni, mis ei olnud algselt arendusplaanis.
+Küsitluse tulemusi hinnates ei olnud võimalik teha piisavalt täpseid ennustusi kliendibaasi suurusele. Küsitlus osutus kasulikuks lisafunktsioonida arendamise seisukohalt.
 
