@@ -3,16 +3,14 @@
 Iga liikme tehtud töö:
 
 **Andre**
-* Backend
-* 
-* 
-* 
+* Mobiilirakendus
+* Back-end
+
 
 **Martin**
 * Testid
-* 
-* 
-* 
+* Back-end
+
 
 **Mark**
 * Diagrammid
